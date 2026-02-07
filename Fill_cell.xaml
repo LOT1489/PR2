@@ -1,0 +1,21 @@
+﻿<Window x:Class="SKLAD.Fill_cell"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SKLAD"
+        mc:Ignorable="d"
+        Title="Fill_cell" Height="450" Width="800">
+    <Grid Background="#FF1ED243">
+        <Button Content="Назад" Click="exit" HorizontalAlignment="Left" Margin="31,386,0,0" VerticalAlignment="Top" Background="#FF2478DC"/>
+        <ComboBox x:Name="addgr" IsEditable="True" HorizontalAlignment="Left" Margin="105,29,0,0" VerticalAlignment="Top" Width="120"/>
+        <ComboBox x:Name="addya" IsEditable="True" HorizontalAlignment="Left" Margin="336,28,0,0" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Заполнить ячейку" Click="AddMovementButton_Click" HorizontalAlignment="Left" Margin="230,68,0,0" VerticalAlignment="Top" Background="#FF1B75DF"/>
+        <Label Content="Переместить" HorizontalAlignment="Left" Margin="19,25,0,0" VerticalAlignment="Top"/>
+        <Label Content="в" HorizontalAlignment="Left" Margin="270,27,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="deleteComboBox" IsEditable="True" HorizontalAlignment="Left" Margin="657,63,0,0" VerticalAlignment="Top" Width="120"/>
+        <Button Content="Удалить запись" Click="DeleteMovementButton_Click"  HorizontalAlignment="Left" Margin="538,64,0,0" VerticalAlignment="Top" Background="#FF2D81E3"/>
+        <Label Content="Выберите ячейку для удаления" HorizontalAlignment="Left" Margin="582,20,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>

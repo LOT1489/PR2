@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище SkladModel" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="Груз">
+    <Key>
+      <PropertyRef Name="Наименование" />
+    </Key>
+    <Property Name="Наименование" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Масса" Type="int" />
+    <Property Name="Кол-во" Type="int" />
+    <Property Name="Ячейка" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Должности">
+    <Key>
+      <PropertyRef Name="Должность" />
+    </Key>
+    <Property Name="Должность" Type="varchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Перемещение">
+    <Key>
+      <PropertyRef Name="ID Перемещения" />
+    </Key>
+    <Property Name="ID Перемещения" Type="int" Nullable="false" />
+    <Property Name="Сотрудник" Type="varchar" MaxLength="50" />
+    <Property Name="Груз" Type="varchar" MaxLength="50" />
+    <Property Name="Ячейка" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Сотрудники">
+    <Key>
+      <PropertyRef Name="Логин" />
+    </Key>
+    <Property Name="Логин" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Пароль" Type="varchar" MaxLength="50" />
+    <Property Name="Должность" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Ячейка">
+    <Key>
+      <PropertyRef Name="Имя/номер" />
+    </Key>
+    <Property Name="Имя/номер" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Статус" Type="varchar" MaxLength="50" />
+    <Property Name="Груз" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <Association Name="FK_Перемещение_Груз">
+    <End Role="Груз" Type="Self.Груз" Multiplicity="0..1" />
+    <End Role="Перемещение" Type="Self.Перемещение" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Груз">
+        <PropertyRef Name="Наименование" />
+      </Principal>
+      <Dependent Role="Перемещение">
+        <PropertyRef Name="Груз" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Перемещение_Сотрудники">
+    <End Role="Сотрудники" Type="Self.Сотрудники" Multiplicity="0..1" />
+    <End Role="Перемещение" Type="Self.Перемещение" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Сотрудники">
+        <PropertyRef Name="Логин" />
+      </Principal>
+      <Dependent Role="Перемещение">
+        <PropertyRef Name="Сотрудник" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Перемещение_Ячейка">
+    <End Role="Ячейка" Type="Self.Ячейка" Multiplicity="0..1" />
+    <End Role="Перемещение" Type="Self.Перемещение" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ячейка">
+        <PropertyRef Name="Имя/номер" />
+      </Principal>
+      <Dependent Role="Перемещение">
+        <PropertyRef Name="Ячейка" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Сотрудники_Должности">
+    <End Role="Должности" Type="Self.Должности" Multiplicity="0..1" />
+    <End Role="Сотрудники" Type="Self.Сотрудники" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Должности">
+        <PropertyRef Name="Должность" />
+      </Principal>
+      <Dependent Role="Сотрудники">
+        <PropertyRef Name="Должность" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="Хранилище SkladModelContainer">
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Груз" EntityType="Self.Груз" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Должности" EntityType="Self.Должности" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Перемещение" EntityType="Self.Перемещение" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Сотрудники" EntityType="Self.Сотрудники" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Ячейка" EntityType="Self.Ячейка" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Перемещение_Груз" Association="Self.FK_Перемещение_Груз">
+      <End Role="Груз" EntitySet="Груз" />
+      <End Role="Перемещение" EntitySet="Перемещение" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Перемещение_Сотрудники" Association="Self.FK_Перемещение_Сотрудники">
+      <End Role="Сотрудники" EntitySet="Сотрудники" />
+      <End Role="Перемещение" EntitySet="Перемещение" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Перемещение_Ячейка" Association="Self.FK_Перемещение_Ячейка">
+      <End Role="Ячейка" EntitySet="Ячейка" />
+      <End Role="Перемещение" EntitySet="Перемещение" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Сотрудники_Должности" Association="Self.FK_Сотрудники_Должности">
+      <End Role="Должности" EntitySet="Должности" />
+      <End Role="Сотрудники" EntitySet="Сотрудники" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="SkladModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Груз">
+    <Key>
+      <PropertyRef Name="Наименование" />
+    </Key>
+    <Property Name="Наименование" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Масса" Type="Int32" />
+    <Property Name="Кол_во" Type="Int32" />
+    <Property Name="Ячейка" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Перемещение" Relationship="Self.FK_Перемещение_Груз" FromRole="Груз" ToRole="Перемещение" />
+  </EntityType>
+  <EntityType Name="Должности">
+    <Key>
+      <PropertyRef Name="Должность" />
+    </Key>
+    <Property Name="Должность" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="Сотрудники" Relationship="Self.FK_Сотрудники_Должности" FromRole="Должности" ToRole="Сотрудники" />
+  </EntityType>
+  <EntityType Name="Перемещение">
+    <Key>
+      <PropertyRef Name="ID_Перемещения" />
+    </Key>
+    <Property Name="ID_Перемещения" Type="Int32" Nullable="false" />
+    <Property Name="Сотрудник" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Груз" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Ячейка" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Груз1" Relationship="Self.FK_Перемещение_Груз" FromRole="Перемещение" ToRole="Груз" />
+    <NavigationProperty Name="Сотрудники" Relationship="Self.FK_Перемещение_Сотрудники" FromRole="Перемещение" ToRole="Сотрудники" />
+    <NavigationProperty Name="Ячейка1" Relationship="Self.FK_Перемещение_Ячейка" FromRole="Перемещение" ToRole="Ячейка" />
+  </EntityType>
+  <EntityType Name="Сотрудники">
+    <Key>
+      <PropertyRef Name="Логин" />
+    </Key>
+    <Property Name="Логин" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Пароль" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Должность" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Должности" Relationship="Self.FK_Сотрудники_Должности" FromRole="Сотрудники" ToRole="Должности" />
+    <NavigationProperty Name="Перемещение" Relationship="Self.FK_Перемещение_Сотрудники" FromRole="Сотрудники" ToRole="Перемещение" />
+  </EntityType>
+  <EntityType Name="Ячейка">
+    <Key>
+      <PropertyRef Name="Имя_номер" />
+    </Key>
+    <Property Name="Имя_номер" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Статус" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Груз" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="Перемещение" Relationship="Self.FK_Перемещение_Ячейка" FromRole="Ячейка" ToRole="Перемещение" />
+  </EntityType>
+  <Association Name="FK_Перемещение_Груз">
+    <End Role="Груз" Type="Self.Груз" Multiplicity="0..1" />
+    <End Role="Перемещение" Type="Self.Перемещение" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Груз">
+        <PropertyRef Name="Наименование" />
+      </Principal>
+      <Dependent Role="Перемещение">
+        <PropertyRef Name="Груз" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Сотрудники_Должности">
+    <End Role="Должности" Type="Self.Должности" Multiplicity="0..1" />
+    <End Role="Сотрудники" Type="Self.Сотрудники" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Должности">
+        <PropertyRef Name="Должность" />
+      </Principal>
+      <Dependent Role="Сотрудники">
+        <PropertyRef Name="Должность" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Перемещение_Сотрудники">
+    <End Role="Сотрудники" Type="Self.Сотрудники" Multiplicity="0..1" />
+    <End Role="Перемещение" Type="Self.Перемещение" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Сотрудники">
+        <PropertyRef Name="Логин" />
+      </Principal>
+      <Dependent Role="Перемещение">
+        <PropertyRef Name="Сотрудник" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Перемещение_Ячейка">
+    <End Role="Ячейка" Type="Self.Ячейка" Multiplicity="0..1" />
+    <End Role="Перемещение" Type="Self.Перемещение" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ячейка">
+        <PropertyRef Name="Имя_номер" />
+      </Principal>
+      <Dependent Role="Перемещение">
+        <PropertyRef Name="Ячейка" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="SkladEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="Груз" EntityType="Self.Груз" />
+    <EntitySet Name="Должности" EntityType="Self.Должности" />
+    <EntitySet Name="Перемещение" EntityType="Self.Перемещение" />
+    <EntitySet Name="Сотрудники" EntityType="Self.Сотрудники" />
+    <EntitySet Name="Ячейка" EntityType="Self.Ячейка" />
+    <AssociationSet Name="FK_Перемещение_Груз" Association="Self.FK_Перемещение_Груз">
+      <End Role="Груз" EntitySet="Груз" />
+      <End Role="Перемещение" EntitySet="Перемещение" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Сотрудники_Должности" Association="Self.FK_Сотрудники_Должности">
+      <End Role="Должности" EntitySet="Должности" />
+      <End Role="Сотрудники" EntitySet="Сотрудники" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Перемещение_Сотрудники" Association="Self.FK_Перемещение_Сотрудники">
+      <End Role="Сотрудники" EntitySet="Сотрудники" />
+      <End Role="Перемещение" EntitySet="Перемещение" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Перемещение_Ячейка" Association="Self.FK_Перемещение_Ячейка">
+      <End Role="Ячейка" EntitySet="Ячейка" />
+      <End Role="Перемещение" EntitySet="Перемещение" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,18 @@
+﻿<Window x:Class="SKLAD.adminS"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SKLAD"
+        mc:Ignorable="d"
+        Title="adminS" Height="450" Width="800">
+    <Grid Background="#FF6EF080">
+        <Button Content="Добавить ячейку" Click="dobya_Click" HorizontalAlignment="Left" Margin="361,92,0,0" VerticalAlignment="Top" Background="#FF3B8AE8"/>
+        <Button Content="Посмотреть ячейки" Click="prosmotrya" HorizontalAlignment="Left" Margin="354,181,0,0" VerticalAlignment="Top" Background="#FF208AE8"/>
+        <Button Content="Назад к авторизации" Click="exit_Click" HorizontalAlignment="Left" Margin="48,379,0,0" VerticalAlignment="Top" Background="#FF3B8AE8"/>
+        <Button Content="Посмотреть грузы" Click="prosmotrgr" HorizontalAlignment="Left" Margin="358,134,0,0" VerticalAlignment="Top" Background="#FF3B8AE8"/>
+        <Label Content="Добро пожаловать" HorizontalAlignment="Left" Margin="48,42,0,0" VerticalAlignment="Top"/>
+        <Button Content="Посмотреть перемещения" Click="toprper_Click" HorizontalAlignment="Left" Margin="335,217,0,0" VerticalAlignment="Top" Background="#FF3B8AE8"/>
+
+    </Grid>
+</Window>

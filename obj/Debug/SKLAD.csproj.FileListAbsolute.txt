@@ -1,0 +1,166 @@
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.csproj.AssemblyReference.cache
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\Authorization.g.cs
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\MainWindow.g.cs
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\App.g.cs
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD_MarkupCompile.cache
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD_MarkupCompile.lref
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\bin\Debug\SKLAD.exe.config
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\bin\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\bin\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\Authorization.baml
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\MainWindow.baml
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.g.resources
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.Properties.Resources.resources
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.csproj.GenerateResource.cache
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.csproj.CoreCompileInputs.cache
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\adminS.g.cs
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\logist.g.cs
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\registration.g.cs
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\adminS.baml
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\logist.baml
+C:\Users\Konan\Desktop\Учебная практика\Файлы\SKLAD\obj\Debug\registration.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\bin\Debug\SKLAD.exe.config
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\bin\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\bin\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.csproj.AssemblyReference.cache
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\adminS.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Authorization.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\logist.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\MainWindow.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\registration.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\App.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD_MarkupCompile.cache
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD_MarkupCompile.lref
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\adminS.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Authorization.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\logist.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\MainWindow.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\registration.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.g.resources
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.Properties.Resources.resources
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.csproj.GenerateResource.cache
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.csproj.CoreCompileInputs.cache
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\bin\Debug\склад.accdb
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\SKLAD_Content.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\dobya.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\dobya.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrya.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrya.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrgr.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrgr.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Gruz.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Gruz.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Priemgruza.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Priemgruza.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrgr11.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrgr11.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\cell_logist.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrya11.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Fill_cell.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\cell_logist.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Prosmotrya11.baml
+C:\Users\Konan\Desktop\Praktika\Files\SKLAD\obj\Debug\Fill_cell.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\bin\Debug\склад.accdb
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\bin\Debug\SKLAD.exe.config
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\bin\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\bin\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.csproj.AssemblyReference.cache
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\adminS.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Authorization.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\cell_logist.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\dobya.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Fill_cell.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Gruz.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\logist.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\MainWindow.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Priemgruza.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrgr.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrgr11.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrya.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrya11.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\registration.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\App.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD_Content.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD_MarkupCompile.cache
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD_MarkupCompile.lref
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\adminS.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Authorization.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\cell_logist.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\dobya.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Fill_cell.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Gruz.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\logist.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\MainWindow.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Priemgruza.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrgr.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrgr11.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrya.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\Prosmotrya11.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\registration.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.g.resources
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.Properties.Resources.resources
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.csproj.GenerateResource.cache
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.csproj.CoreCompileInputs.cache
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\ProsmotrPer.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\ProsmotrPer.baml
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\ProsmotrSotr.g.cs
+C:\Users\Konan\Desktop\Praktika\Files\is_sklad\SKLAD\obj\Debug\ProsmotrSotr.baml
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\склад.accdb
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\SKLAD.exe.config
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.csproj.AssemblyReference.cache
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\adminS.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Authorization.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\cell_logist.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\dobya.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Fill_cell.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Gruz.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\logist.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\MainWindow.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Priemgruza.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrgr.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrgr11.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\ProsmotrPer.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\ProsmotrSotr.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrya.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrya11.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\registration.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\App.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD_Content.g.cs
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD_MarkupCompile.cache
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD_MarkupCompile.lref
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\adminS.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Authorization.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\cell_logist.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\dobya.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Fill_cell.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Gruz.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\logist.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\MainWindow.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Priemgruza.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrgr.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrgr11.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\ProsmotrPer.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\ProsmotrSotr.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrya.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\Prosmotrya11.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\registration.baml
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.g.resources
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.Properties.Resources.resources
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.csproj.GenerateResource.cache
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.csproj.CoreCompileInputs.cache
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.exe
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.pdb
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\EntityFramework.dll
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\EntityFramework.xml
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Konan\Desktop\SKLAD\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\Konan\Desktop\SKLAD\obj\Debug\SKLAD.csproj.Up2Date

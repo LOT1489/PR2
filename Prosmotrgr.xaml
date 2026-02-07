@@ -1,0 +1,21 @@
+﻿<Window x:Class="SKLAD.Prosmotrgr"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SKLAD"
+        mc:Ignorable="d"
+        Title="Prosmotrgr" Height="450" Width="800">
+    <Grid Background="#FF1D77C8">
+        <Button Content="Назад" Click="exit" HorizontalAlignment="Left" Margin="24,393,0,0" VerticalAlignment="Top" Background="#FF21C236"/>
+        <DataGrid x:Name="datagr" AutoGenerateColumns="False" Margin="0,0,0,52" Background="#FF1F80D6">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding [Наименование]}"/>
+                <DataGridTextColumn Header="Масса" Binding="{Binding Масса}"/>
+                <DataGridTextColumn Header="Кол-во" Binding="{Binding Кол-во}"/>
+                <DataGridTextColumn Header="Ячейка" Binding="{Binding Ячейка}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Window>
